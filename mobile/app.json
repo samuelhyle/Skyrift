@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "SkyRift",
+    "slug": "skyrift",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "skyrift",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0B0F1A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "SkyRift needs camera access to capture aurora proof shots.",
+        "NSLocationWhenInUseUsageDescription": "SkyRift needs your location to personalize forecasts and verify captures.",
+        "NSPhotoLibraryAddUsageDescription": "SkyRift can save your best captures to your photo library."
+      }
+    },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#0B0F1A" },
+      "permissions": ["CAMERA", "ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
+    },
+    "web": { "bundler": "metro" },
+    "plugins": [
+      "expo-location",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "SkyRift needs camera access to capture aurora proof shots.",
+          "microphonePermission": "SkyRift does not record audio."
+        }
+      ]
+    ],
+    "extra": {
+      "apiBase": "${EXPO_PUBLIC_API_BASE}"
+    }
+  }
+}

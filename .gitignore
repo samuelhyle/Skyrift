@@ -1,0 +1,21 @@
+# Node
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+web-build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Env
+.env
+
+# DB
+pgdata/
+
+# Claude Code
+.claude/
